@@ -1,0 +1,12 @@
+{
+  "name": "yash-extension",
+  "version": "0.1.0",
+  "description": "The .yash open file format for interactive, animated media, with a reference library, CLI and web tool.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "yash": "cli/yash.js" },
+  "main": "src/yash.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node cli/yash.js validate examples/birthday-invite.yash" },
+  "repository": { "type": "git", "url": "https://github.com/YashK-194/.yash-extension.git" }
+}

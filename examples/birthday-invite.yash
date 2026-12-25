@@ -1,0 +1,36 @@
+{
+  "yash": "0.1",
+  "meta": { "title": "Mia's 8th Birthday", "author": "Example", "aspect": "9:16", "background": "#fff7e6" },
+  "scenes": [
+    {
+      "id": "cover",
+      "background": "#d6246e",
+      "elements": [
+        { "type": "shape", "shape": "circle", "x": 8, "y": 10, "w": 14, "h": 8, "fill": "#ffd93d", "anim": { "name": "float", "duration": 2.4 } },
+        { "type": "shape", "shape": "circle", "x": 76, "y": 72, "w": 12, "h": 7, "fill": "#6bcb77", "anim": { "name": "float", "duration": 3, "delay": 0.5 } },
+        { "type": "text", "text": "You're invited!", "x": 10, "y": 30, "w": 80, "size": 11, "bold": true, "color": "#ffffff", "align": "center", "anim": { "name": "pop", "delay": 0.2 } },
+        { "type": "text", "text": "Mia is turning 8", "x": 10, "y": 44, "w": 80, "size": 6, "color": "#ffe3ef", "align": "center", "anim": { "name": "slide-up", "delay": 0.7 } },
+        { "type": "button", "text": "Open invitation", "x": 22, "y": 62, "w": 56, "h": 8, "size": 5, "fill": "#ffffff", "color": "#d6246e", "anim": { "name": "pulse" }, "on": { "tap": [{ "do": "goto", "scene": "details" }] } }
+      ]
+    },
+    {
+      "id": "details",
+      "background": "#fff7e6",
+      "elements": [
+        { "type": "text", "text": "Saturday, 14 March", "x": 10, "y": 14, "w": 80, "size": 8, "bold": true, "color": "#14213d", "align": "center", "anim": { "name": "slide-up" } },
+        { "type": "text", "text": "3 PM at Sunny Park, Pavilion 2", "x": 10, "y": 26, "w": 80, "size": 5, "color": "#14213d", "align": "center", "anim": { "name": "slide-up", "delay": 0.2 } },
+        { "type": "button", "text": "Any tips?", "x": 30, "y": 42, "w": 40, "h": 6, "size": 4, "fill": "#ece8f7", "color": "#14213d", "on": { "tap": [{ "do": "toggle", "target": "tip" }] } },
+        { "id": "tip", "hidden": true, "type": "text", "text": "Bring a swimsuit. There's a splash pad!", "x": 10, "y": 52, "w": 80, "size": 4.5, "color": "#14213d", "align": "center", "anim": { "name": "fade" } },
+        { "type": "button", "text": "I'll be there!", "x": 22, "y": 70, "w": 56, "h": 8, "size": 5, "fill": "#d6246e", "color": "#ffffff", "on": { "tap": [{ "do": "goto", "scene": "thanks" }] } },
+        { "type": "button", "text": "Back", "x": 38, "y": 84, "w": 24, "h": 6, "size": 4, "fill": "#ece8f7", "color": "#14213d", "on": { "tap": [{ "do": "goto", "scene": "cover" }] } }
+      ]
+    },
+    {
+      "id": "thanks",
+      "background": "#6bcb77",
+      "elements": [
+        { "type": "text", "text": "See you there!", "x": 10, "y": 38, "w": 80, "size": 11, "bold": true, "color": "#14213d", "align": "center", "anim": { "name": "pop" } }
+      ]
+    }
+  ]
+}
