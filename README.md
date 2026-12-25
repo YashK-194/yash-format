@@ -12,7 +12,7 @@ An open file format for interactive, animated media: invitations, cards, tiny st
 ## Quick start
 ```bash
 git clone https://github.com/YashK-194/.yash-format.git
-cd .yash-extension
+cd .yash-format
 python3 -m http.server 8000    # then open http://localhost:8000/web/
 npm test                       # validates the example (Node 18+)
 ```
